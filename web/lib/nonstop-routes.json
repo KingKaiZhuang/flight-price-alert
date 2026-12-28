@@ -1,0 +1,7 @@
+[
+  {
+    "airport": "TSA",
+    "otherAirports": ["LAX", "SFO", "SEA", "JFK"],
+    "alternateAirport": "TPE"
+  }
+]

@@ -1,0 +1,426 @@
+{
+  "TPE": {
+    "name": "桃園",
+    "city": "桃園",
+    "label": "臺灣桃園",
+    "region": "臺灣及離島",
+    "latitude": 25.0777,
+    "longitude": 121.233
+  },
+  "TSA": {
+    "name": "台北松山",
+    "city": "台北",
+    "label": "台北松山",
+    "region": "臺灣及離島",
+    "latitude": 25.06724,
+    "longitude": 121.55282
+  },
+  "RMQ": {
+    "name": "台中清泉崗",
+    "city": "台中",
+    "label": "台中清泉崗",
+    "region": "臺灣及離島",
+    "latitude": 24.2647,
+    "longitude": 120.621
+  },
+  "KHH": {
+    "name": "高雄小港",
+    "city": "高雄",
+    "label": "高雄小港",
+    "region": "臺灣及離島",
+    "latitude": 22.5771,
+    "longitude": 120.35
+  },
+  "MZG": {
+    "name": "澎湖",
+    "city": "澎湖",
+    "label": "澎湖",
+    "region": "臺灣及離島",
+    "latitude": 23.5687,
+    "longitude": 119.628
+  },
+  "KNH": {
+    "name": "金門",
+    "city": "金門",
+    "label": "金門",
+    "region": "臺灣及離島",
+    "latitude": 24.4279,
+    "longitude": 118.359
+  },
+  "NRT": {
+    "name": "東京成田",
+    "city": "東京",
+    "label": "東京成田",
+    "region": "日本",
+    "latitude": 35.76858,
+    "longitude": 140.38871
+  },
+  "HND": {
+    "name": "東京羽田",
+    "city": "東京",
+    "label": "東京羽田",
+    "region": "日本",
+    "latitude": 35.54968,
+    "longitude": 139.78696
+  },
+  "KIX": {
+    "name": "大阪關西",
+    "city": "大阪",
+    "label": "大阪關西",
+    "region": "日本",
+    "latitude": 34.4273,
+    "longitude": 135.244
+  },
+  "NGO": {
+    "name": "名古屋中部",
+    "city": "名古屋",
+    "label": "名古屋中部",
+    "region": "日本",
+    "latitude": 34.8584,
+    "longitude": 136.80499
+  },
+  "FUK": {
+    "name": "福岡",
+    "city": "福岡",
+    "label": "福岡",
+    "region": "日本",
+    "latitude": 33.5859,
+    "longitude": 130.451
+  },
+  "CTS": {
+    "name": "札幌新千歲",
+    "city": "札幌",
+    "label": "札幌新千歲",
+    "region": "日本",
+    "latitude": 42.77475,
+    "longitude": 141.69041
+  },
+  "OKA": {
+    "name": "沖繩那霸",
+    "city": "沖繩",
+    "label": "沖繩那霸",
+    "region": "日本",
+    "latitude": 26.19244,
+    "longitude": 127.6398
+  },
+  "KMJ": {
+    "name": "熊本",
+    "city": "熊本",
+    "label": "熊本",
+    "region": "日本",
+    "latitude": 32.8373,
+    "longitude": 130.855
+  },
+  "KMQ": {
+    "name": "小松",
+    "city": "小松",
+    "label": "小松",
+    "region": "日本",
+    "latitude": 36.39341,
+    "longitude": 136.40689
+  },
+  "ICN": {
+    "name": "首爾仁川",
+    "city": "首爾",
+    "label": "首爾仁川",
+    "region": "韓國",
+    "latitude": 37.4691,
+    "longitude": 126.451
+  },
+  "GMP": {
+    "name": "首爾金浦",
+    "city": "首爾",
+    "label": "首爾金浦",
+    "region": "韓國",
+    "latitude": 37.5583,
+    "longitude": 126.791
+  },
+  "PUS": {
+    "name": "釜山金海",
+    "city": "釜山",
+    "label": "釜山金海",
+    "region": "韓國",
+    "latitude": 35.1795,
+    "longitude": 128.938
+  },
+  "CJU": {
+    "name": "濟州",
+    "city": "濟州",
+    "label": "濟州",
+    "region": "韓國",
+    "latitude": 33.51206,
+    "longitude": 126.49255
+  },
+  "HKG": {
+    "name": "香港",
+    "city": "香港",
+    "label": "香港",
+    "region": "香港、澳門及中國",
+    "latitude": 22.31184,
+    "longitude": 113.91486
+  },
+  "MFM": {
+    "name": "澳門",
+    "city": "澳門",
+    "label": "澳門",
+    "region": "香港、澳門及中國",
+    "latitude": 22.1496,
+    "longitude": 113.592
+  },
+  "PVG": {
+    "name": "上海浦東",
+    "city": "上海",
+    "label": "上海浦東",
+    "region": "香港、澳門及中國",
+    "latitude": 31.1434,
+    "longitude": 121.805
+  },
+  "SHA": {
+    "name": "上海虹橋",
+    "city": "上海",
+    "label": "上海虹橋",
+    "region": "香港、澳門及中國",
+    "latitude": 31.1981,
+    "longitude": 121.33426
+  },
+  "PEK": {
+    "name": "北京首都",
+    "city": "北京",
+    "label": "北京首都",
+    "region": "香港、澳門及中國",
+    "latitude": 40.07735,
+    "longitude": 116.5967
+  },
+  "PKX": {
+    "name": "北京大興",
+    "city": "北京",
+    "label": "北京大興",
+    "region": "香港、澳門及中國",
+    "latitude": 39.50129,
+    "longitude": 116.41397
+  },
+  "SZX": {
+    "name": "深圳寶安",
+    "city": "深圳",
+    "label": "深圳寶安",
+    "region": "香港、澳門及中國",
+    "latitude": 22.63947,
+    "longitude": 113.80326
+  },
+  "XMN": {
+    "name": "廈門高崎",
+    "city": "廈門",
+    "label": "廈門高崎",
+    "region": "香港、澳門及中國",
+    "latitude": 24.54389,
+    "longitude": 118.12745
+  },
+  "BKK": {
+    "name": "曼谷蘇凡納布",
+    "city": "曼谷",
+    "label": "曼谷蘇凡納布",
+    "region": "東南亞",
+    "latitude": 13.6811,
+    "longitude": 100.747
+  },
+  "DMK": {
+    "name": "曼谷廊曼",
+    "city": "曼谷",
+    "label": "曼谷廊曼",
+    "region": "東南亞",
+    "latitude": 13.9126,
+    "longitude": 100.607
+  },
+  "SIN": {
+    "name": "新加坡樟宜",
+    "city": "新加坡",
+    "label": "新加坡樟宜",
+    "region": "東南亞",
+    "latitude": 1.35019,
+    "longitude": 103.994
+  },
+  "KUL": {
+    "name": "吉隆坡",
+    "city": "吉隆坡",
+    "label": "吉隆坡",
+    "region": "東南亞",
+    "latitude": 2.74558,
+    "longitude": 101.71
+  },
+  "HAN": {
+    "name": "河內內排",
+    "city": "河內",
+    "label": "河內內排",
+    "region": "東南亞",
+    "latitude": 21.2212,
+    "longitude": 105.807
+  },
+  "SGN": {
+    "name": "胡志明市新山一",
+    "city": "胡志明市",
+    "label": "胡志明市新山一",
+    "region": "東南亞",
+    "latitude": 10.8188,
+    "longitude": 106.652
+  },
+  "DAD": {
+    "name": "峴港",
+    "city": "峴港",
+    "label": "峴港",
+    "region": "東南亞",
+    "latitude": 16.0439,
+    "longitude": 108.199
+  },
+  "MNL": {
+    "name": "馬尼拉",
+    "city": "馬尼拉",
+    "label": "馬尼拉",
+    "region": "東南亞",
+    "latitude": 14.5086,
+    "longitude": 121.02
+  },
+  "CEB": {
+    "name": "宿霧麥克坦",
+    "city": "宿霧",
+    "label": "宿霧麥克坦",
+    "region": "東南亞",
+    "latitude": 10.30926,
+    "longitude": 123.97974
+  },
+  "DPS": {
+    "name": "峇里島登巴薩",
+    "city": "峇里島",
+    "label": "峇里島登巴薩",
+    "region": "東南亞",
+    "latitude": -8.74841,
+    "longitude": 115.16712
+  },
+  "SYD": {
+    "name": "雪梨",
+    "city": "雪梨",
+    "label": "澳洲雪梨",
+    "region": "大洋洲",
+    "latitude": -33.9461,
+    "longitude": 151.177
+  },
+  "MEL": {
+    "name": "墨爾本",
+    "city": "墨爾本",
+    "label": "墨爾本",
+    "region": "大洋洲",
+    "latitude": -37.67073,
+    "longitude": 144.8379
+  },
+  "BNE": {
+    "name": "布里斯本",
+    "city": "布里斯本",
+    "label": "布里斯本",
+    "region": "大洋洲",
+    "latitude": -27.3842,
+    "longitude": 153.117
+  },
+  "AKL": {
+    "name": "奧克蘭",
+    "city": "奧克蘭",
+    "label": "紐西蘭奧克蘭",
+    "region": "大洋洲",
+    "latitude": -37.01199,
+    "longitude": 174.78633
+  },
+  "LAX": {
+    "name": "洛杉磯",
+    "city": "洛杉磯",
+    "label": "洛杉磯",
+    "region": "北美洲",
+    "latitude": 33.9425,
+    "longitude": -118.408
+  },
+  "SFO": {
+    "name": "舊金山",
+    "city": "舊金山",
+    "label": "舊金山",
+    "region": "北美洲",
+    "latitude": 37.61981,
+    "longitude": -122.37482
+  },
+  "SEA": {
+    "name": "西雅圖",
+    "city": "西雅圖",
+    "label": "西雅圖",
+    "region": "北美洲",
+    "latitude": 47.44794,
+    "longitude": -122.31028
+  },
+  "JFK": {
+    "name": "紐約甘迺迪",
+    "city": "紐約",
+    "label": "紐約甘迺迪",
+    "region": "北美洲",
+    "latitude": 40.63945,
+    "longitude": -73.77932
+  },
+  "EWR": {
+    "name": "紐約紐瓦克",
+    "city": "紐約",
+    "label": "紐約紐瓦克",
+    "region": "北美洲",
+    "latitude": 40.6894,
+    "longitude": -74.17055
+  },
+  "YVR": {
+    "name": "溫哥華",
+    "city": "溫哥華",
+    "label": "溫哥華",
+    "region": "北美洲",
+    "latitude": 49.1939,
+    "longitude": -123.184
+  },
+  "YYZ": {
+    "name": "多倫多皮爾森",
+    "city": "多倫多",
+    "label": "多倫多皮爾森",
+    "region": "北美洲",
+    "latitude": 43.67594,
+    "longitude": -79.62942
+  },
+  "LHR": {
+    "name": "倫敦希斯洛",
+    "city": "倫敦",
+    "label": "倫敦希斯洛",
+    "region": "歐洲",
+    "latitude": 51.47075,
+    "longitude": -0.45991
+  },
+  "CDG": {
+    "name": "巴黎戴高樂",
+    "city": "巴黎",
+    "label": "巴黎戴高樂",
+    "region": "歐洲",
+    "latitude": 49.00896,
+    "longitude": 2.55412
+  },
+  "AMS": {
+    "name": "阿姆斯特丹史基浦",
+    "city": "阿姆斯特丹",
+    "label": "阿姆斯特丹史基浦",
+    "region": "歐洲",
+    "latitude": 52.3086,
+    "longitude": 4.76389
+  },
+  "FRA": {
+    "name": "法蘭克福",
+    "city": "法蘭克福",
+    "label": "法蘭克福",
+    "region": "歐洲",
+    "latitude": 50.02671,
+    "longitude": 8.55835
+  },
+  "FCO": {
+    "name": "羅馬菲烏米奇諾",
+    "city": "羅馬",
+    "label": "羅馬菲烏米奇諾",
+    "region": "歐洲",
+    "latitude": 41.80453,
+    "longitude": 12.252
+  }
+}
